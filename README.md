@@ -1,2 +1,2 @@
-# mine-sao-ordinal-scale
-mine sao:ordinal scale by NanaHaruka
+# MythosCore
+MythosCore: mmorpg system by Naybankgch
