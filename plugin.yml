@@ -1,0 +1,19 @@
+name: MythosCore
+version: 1.0.0
+main: com.mythos.core.MythosCore
+api-version: '26.3'
+author: Mythos Chronicles
+description: RPG Core for Mythos Chronicles MMO
+commands:
+  mythos:
+    description: MythosCore main command
+    usage: /mythos
+    aliases: [mcg]
+  stats:
+    description: View and allocate player stats
+    usage: /stats [str|int|agi|vit] [amount]
+permissions:
+  mythos.admin:
+    default: op
+  mythos.stats:
+    default: true

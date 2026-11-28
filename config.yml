@@ -1,0 +1,34 @@
+# MythosCore V1.0
+max-level: 1000
+points:
+  stat-per-level: 5
+  skill-per-level: 1
+stats:
+  base:
+    hp: 100
+    mana: 100
+    str: 1
+    int: 1
+    agi: 1
+    vit: 1
+  formulas:
+    hp-per-level: 5
+    hp-per-vit: 10
+    mana-per-level: 3
+    mana-per-int: 8
+    str-damage: 1.5
+    int-damage: 2.0
+    agi-critical-per-10: 1.0
+    agi-speed-per-20: 1.0
+    defense-per-5-vit: 1
+leveling:
+  # EXP to next level = 100 * level * (level + 1)
+  exp-formula: "100*level*(level+1)"
+storage:
+  # V1.0 uses SQLite
+  file: players.db
+messages:
+  prefix: "&6&lMYTHOS &8» &r"
+  level-up: "&eLevel Up! &6Level &f%level%"
+  insufficient-points: "&cYou don't have enough Stat Points."
+  allocated: "&aAllocated %amount% point(s) to %stat%. "
